@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of supabased used of Copy of Aviyana Legal",
+  "description": "A legal research portal providing searchable access to Indian model acts like BNS, BNSS, and BSA. It helps users find sections, case law, and generate AI-powered reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
